@@ -1,0 +1,6 @@
+{
+  "name": "FeedForward",
+  "description": "An intelligent, real-time food rescue platform connecting Restaurants, Delivery Partners, and NGOs to eliminate food waste and combat hunger.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
